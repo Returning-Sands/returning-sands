@@ -42,15 +42,11 @@ export function PageHero({
           <h1 className="font-display text-6xl sm:text-7xl md:text-8xl leading-[0.92] text-sand-50">
             {heading}
           </h1>
-          {/* A blank line in the copy starts a new paragraph. */}
-          {intro?.split(/\n\s*\n/).map((para, i) => (
-            <p
-              key={i}
-              className={`${i === 0 ? "mt-6" : "mt-4"} text-lg md:text-xl text-sand-100/85 font-light leading-relaxed max-w-prose`}
-            >
-              {para}
+          {intro && (
+            <p className="mt-6 text-lg md:text-xl text-sand-100/85 font-light leading-relaxed max-w-prose">
+              {intro}
             </p>
-          ))}
+          )}
           {children}
         </Reveal>
       </div>

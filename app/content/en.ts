@@ -120,7 +120,7 @@ export const en = {
     kicker: "Context",
     heading: "What’s at stake",
     body:
-      "Cultural heritage is a tangible expression of identity. In times of conflict, it becomes a strategic target for those seeking to erode the memory, cohesion, and continuity of a people.\n\nAlthough commonly referred to as a ‘civil war,’ Sudan, since 2023, has actually been in the throes of a counter-revolutionary war. The country has witnessed widespread and irreversible damage to archaeological sites, archives, and museums. Notably, through acts of “deliberate cultural erosion,” 60% of the Sudan National Museum’s holdings have been looted in the last three years.\n\nEven though Sudanese heritage expert Ali Nour notes, “what’s done is done,” an urgency remains to remember despite irrevocable loss. Destruction in Sudan is ongoing, not confined to the past, making immediate documentation and action essential. Fully grasping the scale of loss is critical to informing preventative strategies for the country’s future. At the same time, heritage workers continue to operate under extreme, time-sensitive conditions with limited visibility and support, underscoring the urgent need for greater aid, technical expertise, and protective resources.",
+      "Cultural heritage is a tangible expression of identity. In conflict it becomes a target: a way to erode a people’s memory, cohesion, and continuity. Since 2023, Sudan has seen widespread and irreversible damage to archaeological sites, archives, and museums. The destruction is ongoing. Heritage workers operate under extreme conditions with little visibility or support, and they need aid, expertise, and protective resources now.",
     stats: [
       {
         value: "60%",
@@ -177,7 +177,7 @@ export const en = {
     kicker: "2026 to 2027",
     heading: "Events",
     intro:
-      "Returning Sands launches with education and art exhibition events in Cairo, New York and London, serving as both visibility platforms and fundraising catalysts for the documentary at the heart of the project.",
+      "Exhibitions, panels, and fundraising events in three cities. Open to the public, capacity limited.",
     venueTba: "Venue to be announced",
     pastHeading: "Past events",
     pastBadge: "Past event",
@@ -200,7 +200,7 @@ export const en = {
             date: "Dec 16, 2026",
             venue: "The American University in Cairo",
             description:
-              "On December 16th the American University in Cairo will host a half-day series of discussions in collaboration with Sudanese heritage expert Dr. Amira Ahmed. The first panel will be a moderated conversation between Dr. Ahmed and her focus group of Sudanese refugees, exploring the heritage created by displaced people fleeing Sudan. The second moderated panel will be between heritage experts based in Cairo from renowned institutions such as ICCROM, UNESCO, Blue Shield Sudan and the National Archives.",
+              "A half-day series with Dr. Amira Ahmed: a refugee focus group, then a panel with ICCROM, UNESCO, Blue Shield Sudan, and the National Archives.",
             cta: null,
             endsOn: "2026-12-16",
           },
@@ -210,7 +210,7 @@ export const en = {
             date: "Dec 18 to 20, 2026 · Opening night Fri, Dec 18, doors 6pm",
             venue: "Access Art Space, 10 Al Nabrawi, off Champollion St, Cairo",
             description:
-              "A group exhibition at Access Art Space, curated by Sudanese visual artist and curator Reem Aljeally, bringing together Sudanese and Egyptian contemporary artists to examine the relationship between displacement, memory, materiality and return. With Mozafar Ramadan, Mahmoud Talaat, Duha Muhammed, Siddig Alhadi, Laila Adam, Ahmed Qabel, Awab Elmisbah, Ahmed Shawky Hassan, Hiba Alamin, Tibian Bahari.",
+              "Sudanese and Egyptian contemporary artists, curated by Reem Aljeally, on displacement, memory, materiality and return. With Mozafar Ramadan, Mahmoud Talaat, Duha Muhammed, Siddig Alhadi, Laila Adam, Ahmed Qabel, Awab Elmisbah, Ahmed Shawky Hassan, Hiba Alamin and Tibian Bahari.",
             cta: { label: "Exhibition details", href: "https://www.instagram.com/p/DgbE0Osx0b_/" },
             endsOn: "2026-12-20",
           },
@@ -219,7 +219,7 @@ export const en = {
             date: "Ongoing",
             venue: null,
             description:
-              "An oral history project with Cairo’s Sudanese community focused on cultural heritage in exile and personal testimony, with the hope of culminating this research in two formats: an interactive digital repository and museum, and a bilingual Arabic-English coffee-table publication.",
+              "Recording Sudanese heritage in exile, toward a digital repository and a bilingual publication.",
             cta: null,
           },
         ],
@@ -236,7 +236,7 @@ export const en = {
             date: "One week in January 2027",
             venue: null,
             description:
-              "Meditating on the theme of unlikely kinships, this exhibition features four artists, two Bermudian and two Sudanese, who use their art to imagine what returning (physically, culturally, and psychologically) looks like for their two communities, seldom envisaged as relatives. This activation has been generously sponsored by the Bermuda Arts Council.",
+              "Four artists, two Bermudian and two Sudanese, on the unlikely kinship of return. Sponsored by the Bermuda Arts Council.",
             cta: null,
             endsOn: "2027-01-31",
           },
@@ -246,7 +246,7 @@ export const en = {
             date: "January 2027",
             venue: "Culture House, London",
             description:
-              "Founded as an organisation dedicated to preserving Somali cultural heritage, Culture House has extended its circle of care to embrace the rich cultures of its East African neighbours. In January, we’ll be delighted to host a fireside chat on the key themes of the campaign (collective memory, personal testimony, art in conflict, to name a few) with African stakeholders and professionals whose work is rooted in these themes.",
+              "A conversation on collective memory and testimony with African heritage stakeholders.",
             cta: null,
             endsOn: "2027-01-31",
           },
@@ -264,7 +264,7 @@ export const en = {
             date: "Nov 2026",
             venue: null,
             description:
-              "Bringing together philanthropists from the arts and culture world, this exclusive event will present the project’s vision and goals, feature our impact trailer, and have words from the co-founders and director. There will also be contemporary Sudanese art on sale via silent auction. Venue undisclosed.",
+              "For arts and culture philanthropists: impact trailer, remarks, and a silent auction of contemporary Sudanese art.",
             cta: null,
           },
           {
@@ -290,7 +290,7 @@ export const en = {
             date: "Feb 2027",
             venue: null,
             description:
-              "In February 2027, we will host an exhibition of several Sudanese artists, curated by Paris Sistilli and Fatma Yasier. This exhibition will explore themes of memory, return, and home.",
+              "Curated by Paris Sistilli and Fatma Yasier: Sudanese artists on memory, return, and home.",
             cta: null,
             endsOn: "2027-02-28",
           },
@@ -312,32 +312,32 @@ export const en = {
       kicker: "About",
       heading: "Who we are",
       body:
-        "Returning Sands is an international impact collective dedicated to safeguarding Sudanese cultural heritage at a time of profound conflict and displacement.\n\nThrough programming, storytelling, and research, we explore heritage under threat, its power to sustain national identity, and its enduring role in shaping collective memory in various contexts and countries.\n\nAt the heart of the initiative is a documentary film, accompanied by a series of exhibitions and academic panels and an oral history project. Together, these programs will contextualize the film, engage Sudanese and global communities, amplify scholarship and dialogue, and generate support for the documentary’s international rollout.\n\nWith a team rooted in New York City, London, and Cairo, Returning Sands brings together a global network of cultural practitioners, scholars, and community voices to ensure that Sudan’s heritage is not only preserved but seen, understood, and carried forward.",
+        "Founded in 2026 by Camilla Marchese, Yusef Bushara, and Paris Sistilli, Returning Sands is a kaleidoscopic arts-and-culture campaign focused on amplifying the fight for Sudan’s cultural heritage around the world. Working at the intersection of documentary filmmaking, public exhibition, and intercultural education, Returning Sands seeks to ensure that Sudanese heritage remains visible, accessible, and understood for generations to come. As a registered CIC, Returning Sands is entirely not-for-profit, and all funds generated are reinvested in the mission.",
     },
     goals: {
       heading: "What we’re working toward",
       items: [
-        "Support the documentation of endangered heritage and lived memory.",
-        "Amplify the work of Sudanese heritage professionals, including emerging efforts tied to Blue Shield Sudan.",
+        "Support the documentation of endangered Sudanese heritage and lived memory.",
+        "Amplify the work of Sudanese heritage professionals, including the emerging work of Blue Shield Sudan.",
         "Collaborate with Sudanese artists and heritage experts to tackle the issue of futurity in an interdisciplinary fashion.",
-        "Enable future pathways to rebuild, recover, and sustain Sudanese cultural heritage, within the country and across its diaspora.",
-        "Position culture as a core component of humanitarian and post-conflict response.",
+        "Enable future pathways to rebuild, recover, and sustain Sudanese cultural heritage, within the country and across the diaspora.",
+        "Position culture as a core component of humanitarian and conflict response.",
       ],
     },
     film: {
       kicker: "Documentary",
       heading: "The film",
       body:
-        "This documentary will follow the story of Ali Nour, a Sudanese heritage professional leading efforts to protect his country’s cultural legacy amid one of the world’s most devastating and underreported conflicts: a war that has displaced over twelve million people and triggered the widespread, deliberate destruction of museums, archives, and historic sites. The film will highlight links between memory, culture, art, and identity during conflict, and trace an urgent emergency response unfolding from Cairo.\n\nThere, Ali and a network of displaced Sudanese experts coordinate high-risk safeguarding operations across Sudan while confronting the collapse of national infrastructure and the limits of international support. Expanding beyond preservation alone, the film also enters the lives of Sudanese artists, musicians, and scholars in exile, capturing the active creation and transmission of cultural heritage within the diaspora. By interweaving frontline protection efforts with stories of cultural resilience and reinvention, the project positions heritage not only as something under threat, but as a living force: central to identity, survival, and the future of Sudan itself.",
+        "From exile in Egypt, Ali Nour coordinates Sudan’s fight to keep its heritage alive. With national memory under siege, he and a network of displaced Sudanese experts run high-risk safeguarding operations across the country, facing collapsed infrastructure and limited international support. The film also enters the lives of Sudanese artists, musicians, and scholars in exile, where heritage is still being made and passed on. The film will screen at festivals across the SWANA region and internationally.",
       imageAlt: "Archival photograph of a barber at work in Sudan",
       ali: {
         imageAlt: "Ali Nour seated in an armchair in a gallery, paintings on the stone wall behind him",
         name: "Ali Nour",
         role: "Secretary General, Blue Shield Sudan",
-        p1: "Ali Nour is a grants-management specialist and cultural-heritage advocate. He serves as Secretary General of Blue Shield Sudan and rapporteur of the Emergency Response Committee under Sudan’s National Corporation for Antiquities and Museums (NCAM).",
-        p2: "With a background in strategic fundraising, proposal development, and crisis coordination, he supports regional and international efforts to document, stabilise, and protect heritage in Sudan.",
+        p1: "Ali is Secretary General of Blue Shield Sudan and rapporteur of the Emergency Response Committee under Sudan’s National Corporation for Antiquities and Museums (NCAM).",
+        p2: "A grants-management specialist, he supports regional and international efforts to document, stabilise, and protect heritage in Sudan.",
         quote:
-          "“Country is more than territory, it is memory… So if you protect that now, in the middle of this chaos, then we will have a foundation through which we can rebuild.”",
+          "“Beneath the wreckage of homes and hospitals lies another front in this war: the systematic erasure of a nation’s cultural memory.”",
         attribution: "Ali Nour, Blue Shield Sudan",
       },
       director: {
@@ -352,7 +352,7 @@ export const en = {
       heading: "Oral history project",
       imageAlt: "Archival portrait of a woman with a comb",
       body:
-        "With the generous support of the British Council’s Cultural Protection Fund, the oral history project will follow 10 Sudanese artists in Cairo, documenting their experiences of exile, displacement, and cultural loss while collecting personal archives of photographs, documents, artworks, and objects.\n\nCollection and scanning of personal archives and photographs will go beyond the personal archives of the artists highlighted. We hope to collect personal heritage from the Sudanese community in Cairo and abroad, positioning civil society’s archives as key in post-conflict settings.\n\nThese materials will be digitized into a community-led digital archive, positioning civil-society collections as critical resources for post-conflict cultural recovery. The archive will ultimately become a virtual museum, making Sudanese cultural memory accessible to audiences worldwide and preserving these stories and materials for future generations.",
+        "With the generous support of the British Council’s Cultural Protection Fund, our oral history project will follow upwards of 10 Sudanese artists in Cairo, documenting their experiences of exile, displacement, and cultural loss while collecting personal archives of photographs, documents, artworks, and objects. The archive will ultimately become a bilingual virtual museum, making Sudanese cultural memory accessible to audiences worldwide and preserving these stories and materials for future generations.\n\nCollection and scanning of personal archives and photographs will also go beyond the artists highlighted, and will include personal heritage from the Sudanese community in Cairo and abroad, positioning civil society’s archives as key in post-conflict settings.",
     },
     team: {
       heading: "The team",
@@ -366,7 +366,7 @@ export const en = {
           base: "New York",
           email: "paris@returningsands.org",
           linkedin: "https://www.linkedin.com/in/paris-quetzal-sistilli-960b341b2/",
-          bio: "A Mexican-American cultural heritage researcher and practitioner focused on heritage protection, cultural policy, and collective memory. She holds BAs in Middle Eastern Politics from Sciences Po Paris and Political Science from Columbia University. Her writing has appeared in the Journal of Art Crime and in art law journals at UC Berkeley and Harvard Law. She is a podcast producer for the Center for Art Law and a researcher with the Cultural Heritage at Risk database.",
+          bio: "A Mexican-American cultural heritage researcher focused on heritage protection, cultural policy, and collective memory. Degrees from Sciences Po and Columbia. Published in the Journal of Art Crime and art-law journals at UC Berkeley and Harvard.",
         },
         {
           name: "Yusef Bushara",
@@ -393,7 +393,7 @@ export const en = {
           website: "https://www.basmakhalifa.com/",
           role: "Executive Producer",
           base: "London",
-          bio: "A Sudanese creative and the founder of Zola Studios. Her filmmaking centres on character-driven storytelling that foregrounds underrepresented voices and lived experiences. Her debut feature, broadcast on BBC3 and BBC1, reached over 10 million viewers worldwide and earned her a “Newcomer of the Year” nomination at the Edinburgh TV Festival. She has since directed documentaries and short-form films for major outlets and global brands, including the BBC, Channel 4, Meta, Apple, and Netflix.",
+          bio: "A Sudanese creative and founder of Zola Studios, making character-driven stories that centre underrepresented voices. Her debut feature reached over 10 million viewers and earned a Newcomer of the Year nomination at the Edinburgh TV Festival.",
         },
         {
           name: "Aicha Cherif",
@@ -402,7 +402,7 @@ export const en = {
           website: "https://www.aichacherif.com/",
           role: "Director · Writer",
           base: "New York",
-          bio: "A director based in New York City, drawn to storytelling as a means of excavation and the emotional architectures that shape how we belong to one another. Her documentary HEAT screened in Film Forum’s Tenement Stories, a century-spanning New York City retrospective, where she was the youngest director. She is a 2026 Sundance x Adobe Ignite Fellow, a yearlong fellowship supporting emerging filmmakers.",
+          bio: "A New York-based director drawn to storytelling as a means of excavation, and to the emotional architectures that shape how we belong to one another. Her documentary HEAT screened in Film Forum’s Tenement Stories retrospective, where she was the youngest director. She is a 2026 Sundance x Adobe Ignite Fellow.",
         },
       ],
       coreTeamHeading: "Core team",
