@@ -60,9 +60,15 @@ export function InstagramBlock({ t, href }: { t: Gallery; href: string }) {
           </a>
         </Reveal>
         {t.instagramPosts.length > 0 && (
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          // Flex-wrap rather than grid so a short last row sits centred.
+          <ul className="flex flex-wrap justify-center gap-6">
             {t.instagramPosts.map((p, i) => (
-              <Reveal as="li" key={p.href} className="reveal" delay={i * 90}>
+              <Reveal
+                as="li"
+                key={p.href}
+                className="reveal w-full sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]"
+                delay={i * 90}
+              >
                 <a
                   href={p.href}
                   target="_blank"

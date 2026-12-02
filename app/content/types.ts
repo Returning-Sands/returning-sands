@@ -74,6 +74,16 @@ export type EventItem = {
   readonly stamp?: string;
   /** Null falls back to `events.defaultCta` (an email link). */
   readonly cta: EventCta | null;
+  /** Non-translatable. Last day of the event, YYYY-MM-DD. The day after it,
+   *  the event moves to "Past events" by itself. Omit for ongoing or
+   *  undated events, which always stay under their city. */
+  readonly endsOn?: string;
+  /** Shown instead of `description` once the event is past. */
+  readonly recap?: string;
+  /** Photo on the past-event card. `src` is non-translatable. */
+  readonly photo?: { readonly src: string; readonly alt: string; readonly credit?: string };
+  /** Link on the past-event card, e.g. the Instagram recap post. */
+  readonly recapCta?: EventCta;
 };
 
 export type EventCity = {
@@ -245,6 +255,12 @@ export type SiteContent = {
     readonly heading: string;
     readonly intro: string;
     readonly venueTba: string;
+    /** Heading of the section that collects finished events. */
+    readonly pastHeading: string;
+    /** Small label on each past-event card. */
+    readonly pastBadge: string;
+    /** Shown under a city once all its dated events are past. */
+    readonly moreSoon: string;
     /** Used when an event has `cta: null`. `{event}` is replaced with the event title. */
     readonly defaultCta: {
       readonly label: string;

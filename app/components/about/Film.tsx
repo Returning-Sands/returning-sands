@@ -15,7 +15,11 @@ export function Film({ t }: { t: SiteContent["about"]["film"] }) {
           <Reveal className="md:col-span-6 reveal-lg">
             <BrandStamp name="RS_Documentary_white" height={110} className="mb-8 -rotate-3" />
             <SectionHeading kicker={t.kicker} heading={t.heading} tone="light" id="film" />
-            <p className="mt-8 text-lg leading-relaxed text-sand-100/85 max-w-prose">{t.body}</p>
+            {t.body.split(/\n\s*\n/).map((para, i) => (
+              <p key={i} className={`${i === 0 ? "mt-8" : "mt-4"} text-lg leading-relaxed text-sand-100/85 max-w-prose`}>
+                {para}
+              </p>
+            ))}
           </Reveal>
           <Reveal className="md:col-span-5 md:col-start-8 reveal" delay={120}>
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-nile-800 parallax">

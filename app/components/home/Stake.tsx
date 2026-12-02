@@ -13,8 +13,10 @@ export function Stake({ t }: { t: SiteContent["stake"] }) {
           <Reveal className="md:col-span-5 reveal-lg">
             <SectionHeading kicker={t.kicker} heading={t.heading} />
           </Reveal>
-          <Reveal className="md:col-span-7 md:col-start-6 text-lg leading-relaxed text-ink/80 reveal" delay={120}>
-            <p>{t.body}</p>
+          <Reveal className="md:col-span-7 md:col-start-6 text-lg leading-relaxed text-ink/80 reveal flex flex-col gap-5" delay={120}>
+            {t.body.split(/\n\s*\n/).map((para, i) => (
+              <p key={i}>{para}</p>
+            ))}
           </Reveal>
         </div>
 
