@@ -195,14 +195,14 @@ export const en = {
         body: null,
         items: [
           {
-            title: "Educational Panel · AUC",
+            title: "American University in Cairo Panels",
             stamp: "RS_AU_cairo_white",
-            date: "Dec 16, 2026",
-            venue: "The American University in Cairo",
+            date: "Dec 17, 2026 · 10:30am to 1pm",
+            venue: "Hill House 102, AUC Tahrir Campus, Cairo",
             description:
-              "A half-day series with Dr. Amira Ahmed: a refugee focus group, then a panel with ICCROM, UNESCO, Blue Shield Sudan, and the National Archives.",
-            cta: null,
-            endsOn: "2026-12-16",
+              "A morning of academic and cultural conversations on Sudan and Sudanese cultural heritage, then tea. Session 1, Sudanese Cultural Heritage: the space between academia, arts, and archives, facilitated by AlBaraa Quradi (AUC) with panelists Dr. Ismail AlFahil and Fatima Alzahraa Khalid. Session 2, Young-Blood: Art, Resilience, and Cultural Continuity, chaired by Prof. Adel Harbi, with Omar Salah Abdelhai (visual arts and painting), Wahj Abdelazeem (film direction and acting), Amira Kamel (cinema) and Mohamed Amer (music).",
+            cta: { label: "Event details", href: "https://www.instagram.com/p/DgybnMnEXrJ/" },
+            endsOn: "2026-12-17",
           },
           {
             title: "Returning Sands: An Afterlife",
@@ -517,6 +517,16 @@ export const en = {
     instagramIntro: "Recent posts from @returningsands.",
     instagramButton: "Follow @returningsands",
     instagramPosts: [
+      {
+        href: "https://www.instagram.com/p/DgybnMnEXrJ/",
+        image: "/instagram/DgybnMnEXrJ.jpg",
+        alt: "Poster for the Returning Sands panels at The American University in Cairo, Hill House 102, AUC Tahrir Campus, 17 December, 10:30 to 13:00, listing both sessions and their speakers",
+      },
+      {
+        href: "https://www.instagram.com/reel/Dgx_40zycDf/",
+        image: "/instagram/Dgx_40zycDf.jpg",
+        alt: "We created a community archival collage: cut-out Sudanese photographs, portraits, magazines and a Returning Sands passport, from the New York night",
+      },
       {
         href: "https://www.instagram.com/p/DgbE0Osx0b_/",
         image: "/instagram/DgbE0Osx0b_.jpg",
