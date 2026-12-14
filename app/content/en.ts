@@ -197,12 +197,12 @@ export const en = {
           {
             title: "American University in Cairo Panels",
             stamp: "RS_AU_cairo_white",
-            date: "Dec 17, 2026 · 10:30am to 1pm",
+            date: "Wed, Dec 16, 2026 · 10:30am to 1pm",
             venue: "Hill House 102, AUC Tahrir Campus, Cairo",
             description:
               "A morning of academic and cultural conversations on Sudan and Sudanese cultural heritage, then tea. Session 1, Sudanese Cultural Heritage: the space between academia, arts, and archives, facilitated by AlBaraa Quradi (AUC) with panelists Dr. Ismail AlFahil and Fatima Alzahraa Khalid. Session 2, Young-Blood: Art, Resilience, and Cultural Continuity, chaired by Prof. Adel Harbi, with Omar Salah Abdelhai (visual arts and painting), Wahj Abdelazeem (film direction and acting), Amira Kamel (cinema) and Mohamed Amer (music).",
             cta: { label: "Register to attend", href: "https://docs.google.com/forms/d/e/1FAIpQLSfOiTuJ_e6jJvTdvyqm_zeM77pxUfR59LhSS9Or0VUmX8qsQw/viewform" },
-            endsOn: "2026-12-17",
+            endsOn: "2026-12-16",
           },
           {
             title: "Returning Sands: An Afterlife",
@@ -520,7 +520,7 @@ export const en = {
       {
         href: "https://www.instagram.com/p/DgybnMnEXrJ/",
         image: "/instagram/DgybnMnEXrJ.jpg",
-        alt: "Poster for the Returning Sands panels at The American University in Cairo, Hill House 102, AUC Tahrir Campus, 17 December, 10:30 to 13:00, listing both sessions and their speakers",
+        alt: "Poster for the Returning Sands panels at The American University in Cairo, Hill House 102, AUC Tahrir Campus, Wednesday 16 December, 10:30 to 13:00, listing both sessions",
       },
       {
         href: "https://www.instagram.com/reel/Dgx_40zycDf/",
