@@ -201,7 +201,7 @@ export const en = {
             venue: "Hill House 102, AUC Tahrir Campus, Cairo",
             description:
               "A morning of academic and cultural conversations on Sudan and Sudanese cultural heritage, then tea. Session 1, Sudanese Cultural Heritage: the space between academia, arts, and archives, facilitated by AlBaraa Quradi (AUC) with panelists Dr. Ismail AlFahil and Fatima Alzahraa Khalid. Session 2, Young-Blood: Art, Resilience, and Cultural Continuity, chaired by Prof. Adel Harbi, with Omar Salah Abdelhai (visual arts and painting), Wahj Abdelazeem (film direction and acting), Amira Kamel (cinema) and Mohamed Amer (music).",
-            cta: { label: "Event details", href: "https://www.instagram.com/p/DgybnMnEXrJ/" },
+            cta: { label: "Register to attend", href: "https://docs.google.com/forms/d/e/1FAIpQLSfOiTuJ_e6jJvTdvyqm_zeM77pxUfR59LhSS9Or0VUmX8qsQw/viewform" },
             endsOn: "2026-12-17",
           },
           {
