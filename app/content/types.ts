@@ -84,6 +84,11 @@ export type EventItem = {
   readonly photo?: { readonly src: string; readonly alt: string; readonly credit?: string };
   /** Link on the past-event card, e.g. the Instagram recap post. */
   readonly recapCta?: EventCta;
+  /** A project rather than a dated event: no venue line. */
+  readonly project?: boolean;
+  /** Funder or partner logo shown beside the stamp. `src` is non-translatable;
+   *  use a white version, as the cards are dark. */
+  readonly partnerLogo?: { readonly src: string; readonly alt: string };
 };
 
 export type EventCity = {

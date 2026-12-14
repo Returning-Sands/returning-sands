@@ -200,9 +200,10 @@ export const en = {
             date: "Wed, Dec 16, 2026 · 10:30am to 1pm",
             venue: "Hill House 102, AUC Tahrir Campus, Cairo",
             description:
-              "A morning of academic and cultural conversations on Sudan and Sudanese cultural heritage, then tea. Session 1, Sudanese Cultural Heritage: the space between academia, arts, and archives, facilitated by AlBaraa Quradi (AUC) with panelists Dr. Ismail AlFahil and Fatima Alzahraa Khalid. Session 2, Young-Blood: Art, Resilience, and Cultural Continuity, chaired by Prof. Adel Harbi, with Omar Salah Abdelhai (visual arts and painting), Wahj Abdelazeem (film direction and acting), Amira Kamel (cinema) and Mohamed Amer (music).",
+              "Join us for a day of academic and cultural conversations on Sudan and Sudanese cultural heritage, hosted by Returning Sands and The American University in Cairo.\n\nSession 1. Sudanese Cultural Heritage: the space between academia, arts, and archives. What Sudanese “cultural heritage” means, why it matters, and what it takes to preserve it. Facilitator: AlBaraa Quradi (AUC). Panelists: Dr. Ismail AlFahil and Fatima Alzahraa Khalid.\n\nSession 2. Young-Blood: Art, Resilience, and Cultural Continuity. Young Sudanese artists in visual arts, cinema, acting and music on art as a tool for resilience, cultural continuity and intercultural dialogue in conflict and displacement. Chair: Prof. Adel Harbi. Panelists: Omar Salah Abdelhai (visual arts and painting), Wahj Abdelazeem (film direction and acting), Amira Kamel (cinema) and Mohamed Amer (music).\n\nStay for tea and conversation afterwards.",
             cta: { label: "Register to attend", href: "https://docs.google.com/forms/d/e/1FAIpQLSfOiTuJ_e6jJvTdvyqm_zeM77pxUfR59LhSS9Or0VUmX8qsQw/viewform" },
             endsOn: "2026-12-16",
+            partnerLogo: { src: "/partners/british-council-white.png", alt: "British Council" },
           },
           {
             title: "Returning Sands: An Afterlife",
@@ -213,32 +214,34 @@ export const en = {
               "Sudanese and Egyptian contemporary artists, curated by Reem Aljeally, on displacement, memory, materiality and return. With Mozafar Ramadan, Mahmoud Talaat, Duha Muhammed, Siddig Alhadi, Laila Adam, Ahmed Qabel, Awab Elmisbah, Ahmed Shawky Hassan, Hiba Alamin and Tibian Bahari.",
             cta: { label: "Exhibition details", href: "https://www.instagram.com/p/DgbE0Osx0b_/" },
             endsOn: "2026-12-20",
+            partnerLogo: { src: "/partners/british-council-white.png", alt: "British Council" },
           },
           {
             title: "Oral History Project",
-            date: "Ongoing",
+            date: "Ongoing project",
             venue: null,
+            project: true,
             description:
-              "Recording Sudanese heritage in exile, toward a digital repository and a bilingual publication.",
-            cta: null,
+              "With the support of the British Council’s Cultural Protection Fund, we are following more than ten Sudanese artists in Cairo, recording their experiences of exile, displacement and cultural loss, and collecting their personal archives: photographs, documents, artworks and objects. Collection reaches beyond the artists to the wider Sudanese community in Cairo and abroad. The materials will become a community-led digital archive and, in time, a bilingual virtual museum.",
+            cta: { label: "About the project", href: "/about#oral-history" },
           },
         ],
       },
       {
         id: "london",
         city: "London",
-        when: "Jan 2027",
+        when: "Jan to Feb 2027",
         body: null,
         items: [
           {
             title: "London Exhibition",
             stamp: "RS_Ruby_cruel_london_white",
-            date: "One week in January 2027",
-            venue: null,
+            date: "From Sat, Jan 16, 2027, into February",
+            venue: "Ruby Cruel, 250 Morning Lane, Homerton, London E9 6RQ",
             description:
               "Four artists, two Bermudian and two Sudanese, on the unlikely kinship of return. Sponsored by the Bermuda Arts Council.",
             cta: null,
-            endsOn: "2027-01-31",
+            endsOn: "2027-02-28",
           },
           {
             title: "Culture House Fireside",
@@ -276,13 +279,13 @@ export const en = {
             cta: { label: "RSVP and tickets", href: "https://www.viewcy.com/event/returning_sands" },
             endsOn: "2026-11-14",
             recap:
-              "Sold out. Our first community night, hosted with Al-Bait Baitkom: live performances, archival collaging, and an evening celebrating Sudanese cultural heritage. Thank you to Huta and Noon for curating the lineup, and to everyone who came. All donations go to the documentary.",
+              "Sold out. For our first New York event we turned the film’s archive into an interactive collage: old photographs, portraits, magazines, maps and letters, printed and laid out for guests to hold, cut and glue. The night closed with an open mic of Sudanese creatives in New York, hosted by Al-Bait Baitkom. Collage organised by @collagequetzal; lineup curated by Huta and Noon. Thank you to everyone who came and added their piece. All donations go to the documentary.",
             photo: {
               src: "/img/nyc-night.jpg",
               alt: "A speaker with a microphone on stage at The People’s Forum, in front of a Returning Sands slide, New York, November 2026",
               credit: "Photo: @isa.velavida",
             },
-            recapCta: { label: "See the photos on Instagram", href: "https://www.instagram.com/p/Df1EjEXFIeA/" },
+            recapCta: { label: "Watch the collage reel", href: "https://www.instagram.com/reel/Dgx_40zycDf/" },
           },
           {
             title: "Exhibition",

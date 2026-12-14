@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { SiteContent } from "../../content";
 import { Reveal } from "../../Reveal";
 import { PerfSeam } from "../../Stamp";
@@ -85,16 +86,42 @@ function UpcomingCard({ t, it, delay }: { t: Events; it: Item; delay: number }) 
       className="rounded-2xl border border-sand-100/15 bg-sand-50/[0.04] p-8 flex flex-col gap-4 reveal"
       delay={delay}
     >
-      {it.stamp && <BrandStamp name={it.stamp} height={82} className="-rotate-2 mb-2" />}
+      {(it.stamp || it.partnerLogo) && (
+        <div className="flex items-center gap-5 mb-2">
+          {it.stamp && <BrandStamp name={it.stamp} height={82} className="-rotate-2" />}
+          {it.partnerLogo && (
+            <Image
+              src={it.partnerLogo.src}
+              alt={it.partnerLogo.alt}
+              width={137}
+              height={40}
+              className="h-10 w-auto opacity-90"
+            />
+          )}
+        </div>
+      )}
       <h3 className="font-display text-2xl text-sand-50">{it.title}</h3>
       <p className="text-sand-300 uppercase tracking-[0.14em] text-[0.7rem]">{it.date}</p>
-      <p className={`text-sm ${it.venue ? "text-sand-100/75" : "italic text-sand-100/55"}`}>
-        {it.venue ?? t.venueTba}
-      </p>
-      <p className="text-sand-100/80 text-sm leading-relaxed flex-1">{it.description}</p>
+      {/* Projects (e.g. the oral history) have no venue line. */}
+      {!it.project && (
+        <p className={`text-sm ${it.venue ? "text-sand-100/75" : "italic text-sand-100/55"}`}>
+          {it.venue ?? t.venueTba}
+        </p>
+      )}
+      <div className="text-sand-100/80 text-sm leading-relaxed flex-1 flex flex-col gap-3">
+        {it.description.split(/\n\s*\n/).map((para, i) => (
+          <p key={i}>{para}</p>
+        ))}
+      </div>
       {/* A real RSVP/ticket link opens in a new tab and is filled, so it
-          stands out from the "email us" fallback on other events. */}
-      {it.cta ? (
+          stands out from the "email us" fallback on other events. Links to
+          our own pages stay in the tab. */}
+      {it.cta && it.cta.href.startsWith("/") ? (
+        <Link href={it.cta.href} className={`${btn.lightOutline} text-sm self-start mt-2`}>
+          {it.cta.label}
+          <Arrow />
+        </Link>
+      ) : it.cta ? (
         <a
           href={cta.href}
           target="_blank"
