@@ -212,7 +212,7 @@ export const en = {
             venue: "Access Art Space, 10 Al Nabrawi, off Champollion St, Cairo",
             description:
               "Sudanese and Egyptian contemporary artists, curated by Reem Aljeally, on displacement, memory, materiality and return. With Mozafar Ramadan, Mahmoud Talaat, Duha Muhammed, Siddig Alhadi, Laila Adam, Ahmed Qabel, Awab Elmisbah, Ahmed Shawky Hassan, Hiba Alamin and Tibian Bahari.",
-            cta: { label: "Exhibition details", href: "https://www.instagram.com/p/DgbE0Osx0b_/" },
+            cta: { label: "Exhibition guide", href: "/afterlife" },
             endsOn: "2026-12-20",
             partnerLogo: { src: "/partners/british-council-white.png", alt: "British Council" },
           },
